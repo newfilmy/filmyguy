@@ -1732,7 +1732,7 @@ const movieDatabase = [
   },
   {
   siteName: "NetOut",
-  category: "Netflix 2.0",
+  category: "Movie & Series",
   siteFeatures: ["Netflix 2.0", "Quality 1080p Max"],
   more: ["Netflix 2.0"],
   url: "https://netout.pages.dev/home",
