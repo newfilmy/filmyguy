@@ -1903,5 +1903,71 @@ Netflix 2.0
       </div>
     `,
   },
+  
+  // CinemaOS
+  {
+    siteName: "CinemaOS <sub>Online Streaming</sub>",
+    category: "Movie & Series",
 
+    siteFeatures: [
+      "Movies",
+      "TV Shows",
+      "Anime",
+      "Search",
+      "Discover",
+      "Trending Movies",
+      "Trending TV Shows",
+      "Top 10 Movies",
+      "Top 10 Shows",
+      "Top Rated",
+      "Coming Soon",
+      "Browse by Genre",
+      "Streaming Providers",
+      "Download Center",
+      "Watchlist",
+      "Live Sports",
+      "Responsive UI",
+    ],
+
+    more: [
+      "<b>Database:</b> TMDB and AniList integration.",
+      "<b>Streaming Providers:</b> Netflix, Prime Video, Apple TV+, Disney+, Max, Hulu, Paramount+, Peacock, Crunchyroll and more.",
+      "<b>Download Center:</b> Search movies and download from multiple third-party sources.",
+      "<b>Download Sources:</b> Includes MoviesMAD, 4KHDHub and other providers.",
+      "<b>TV Downloads:</b> Select specific seasons and episodes for downloading.",
+      "<b>Discovery:</b> Trending content, popular titles, ratings and upcoming releases.",
+      "<b>Genre Navigation:</b> Action, Adventure, Animation, Comedy, Crime, Documentary, Drama, Fantasy, Horror, Mystery, Romance, Sci-Fi, Thriller and more.",
+      "<b>Personalization:</b> Watchlist and user settings.",
+      "<b>Applications:</b> Android, Android TV and Fire TV support.",
+      "<b>Hosting:</b> Does not host media files; content is provided through third-party sources.",
+    ],
+
+    url: "https://cinemaos.live/",
+
+    tags: [
+      "cinemaos",
+      "online streaming",
+      "movies",
+      "tv shows",
+      "anime",
+      "streaming",
+      "download",
+      "tmdb",
+      "anilist",
+      "netflix",
+      "4khdhub",
+      "moviesmad",
+      "live sports",
+      "watchlist",
+      "trending",
+    ],
+
+    html: `
+      <div style="background:#eef6ff;border:1px solid #b6d4fe;border-left:5px solid #6f42c1;padding:15px;border-radius:8px;color:#1f2937;font-family:Arial,sans-serif;">
+        <h3 style="margin:0 0 10px;font-size:18px;color:#6f42c1;">🎬 CinemaOS</h3>
+        <p style="margin:0;">An all-in-one Movie and TV discovery platform featuring Anime, trending charts, streaming provider discovery, personalized watchlists and a dedicated download center with multiple third-party sources.</p>
+      </div>
+    `,
+  },
+  
 ];
