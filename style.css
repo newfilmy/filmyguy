@@ -405,6 +405,7 @@ footer p {
     max-width: 700px;
     display: block;
     margin: 10px auto;
+    margin-bottom: 20px;
     border: 1px solid;
     text-align: center;
     padding: 4px 0;
