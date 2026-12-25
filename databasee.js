@@ -1741,6 +1741,167 @@ const movieDatabase = [
 Netflix 2.0
         </div>`,
 },
-  
+    // frameXTV
+  {
+    siteName: "frameXTV",
+    category: "Movie & Series",
+
+    siteFeatures: [
+      "Movies",
+      "TV Shows",
+      "Anime",
+      "Search",
+      "Online Streaming",
+      "Multiple Streaming Servers",
+      "Subtitle Support",
+      "Episode Selector",
+      "Watch History",
+      "Continue Watching",
+      "Responsive UI",
+    ],
+
+    more: [
+      "<b>Streaming Providers:</b> Vega, Nebula, Sirius and Solis.",
+      "<b>Player API:</b> Supports iframe embedding and JavaScript postMessage controls.",
+      "<b>Playback Controls:</b> Play, Pause, Seek, Volume, Playback Speed and Server Selection.",
+      "<b>Subtitle:</b> Language selection and subtitle controls.",
+      "<b>Episode Navigation:</b> Next Episode, Episode Selector and Skip Intro support.",
+      "<b>Playback Progress:</b> Saves viewing progress locally and supports resume playback.",
+      "<b>Custom Player:</b> Supports autoplay, muted playback, custom colors and playback timestamps.",
+      "<b>Content:</b> Movies, TV Shows and Anime.",
+    ],
+
+    url: "https://framextv.app/",
+
+    tags: [
+      "framextv",
+      "movies",
+      "tv shows",
+      "anime",
+      "streaming",
+      "online player",
+      "subtitle",
+      "watch history",
+      "multiple servers",
+      "embed player",
+    ],
+
+    html: `
+      <div style="background:#eef6ff;border:1px solid #b6d4fe;border-left:5px solid #6f42c1;padding:15px;border-radius:8px;color:#1f2937;font-family:Arial,sans-serif;">
+        <h3 style="margin:0 0 10px;font-size:18px;color:#6f42c1;">🎬 frameXTV</h3>
+        <p style="margin:0;">A streaming platform for Movies, TV Shows and Anime featuring multiple streaming providers, subtitle support, episode navigation and a customizable HTML5 player with API integration.</p>
+      </div>
+    `,
+  },
+
+
+  // BollyMod
+  {
+    siteName: "BollyMod",
+    category: "Movie & Series",
+
+    siteFeatures: [
+      "Bollywood Movies",
+      "Hollywood Movies",
+      "South Indian Movies",
+      "Web Series",
+      "Dual Audio",
+      "Multi Audio",
+      "Multiple Languages",
+      "Genre Categories",
+      "Year-wise Categories",
+      "Quality Selection",
+      "Latest Releases",
+      "Search",
+      "Movie Requests",
+    ],
+
+    more: [
+      "<b>Languages:</b> English, Bengali, Gujarati, Kannada, Malayalam, Marathi, Tamil, Telugu and Punjabi.",
+      "<b>Quality:</b> 480p, 720p, 1080p and 4K.",
+      "<b>Formats:</b> BluRay, HDRip, HDTC and Web-DL.",
+      "<b>Genres:</b> Action, Adventure, Animation, Anime, Biography, Comedy, Crime, Documentary, Drama, Family, Fantasy, Horror, Mystery, Romance, Sci-Fi, Thriller and more.",
+      "<b>Year-wise Navigation:</b> Individual year categories from 1990s through 2026.",
+      "<b>OTT Collections:</b> Netflix, Amazon Prime Video, JioCinema, SonyLIV, ZEE5, Hotstar, ALT Balaji and other platforms.",
+      "<b>Additional Categories:</b> Adult Movies, K-Drama and South Indian Movies.",
+      "<b>Request System:</b> Dedicated movie request page.",
+      "<b>Domain Update:</b> Homepage announces BollyMod.Net as the new official domain.",
+    ],
+
+    url: "https://bollymod.beer/",
+
+    tags: [
+      "bollymod",
+      "bollywood",
+      "hollywood",
+      "south indian",
+      "movies",
+      "web series",
+      "dual audio",
+      "multi audio",
+      "hindi dubbed",
+      "bengali movies",
+      "4k",
+      "1080p",
+      "720p",
+      "480p",
+      "bluray",
+      "web-dl",
+      "ott",
+      "anime",
+    ],
+
+    html: `
+      <div style="background:#eef6ff;border:1px solid #b6d4fe;border-left:5px solid #0d6efd;padding:15px;border-radius:8px;color:#1f2937;font-family:Arial,sans-serif;">
+        <h3 style="margin:0 0 10px;font-size:18px;color:#0d6efd;">🎬 BollyMod</h3>
+        <p style="margin:0;">A Movie and Web Series download portal featuring Bollywood, Hollywood and South Indian content, multiple languages, dual audio, OTT collections and various video qualities from 480p to 4K.</p>
+        <p style="margin:8px 0 0;"><b>Domain Update:</b> BollyMod.Net</p>
+      </div>
+    `,
+  },
+
+
+  // PornMod
+  {
+    siteName: "PornMod",
+    category: "Other",
+
+    siteFeatures: [
+      "Adult Videos",
+      "4K Videos",
+      "Video Categories",
+      "Channel Categories",
+      "Search",
+      "Download",
+    ],
+
+    more: [
+      "<b>Navigation:</b> Home, Videos, Pornstars and Channel.",
+      "<b>Quality:</b> Dedicated 4K category.",
+      "<b>Collections:</b> Studio and channel-based content collections.",
+      "<b>Additional Features:</b> Latest uploads, pagination and content search.",
+      "<b>Request System:</b> Dedicated request page.",
+    ],
+
+    url: "https://pornmod.online/",
+
+    tags: [
+      "pornmod",
+      "adult",
+      "18+",
+      "videos",
+      "4k",
+      "download",
+      "channels",
+      "video search",
+    ],
+
+    html: `
+      <div style="background:#eef6ff;border:1px solid #b6d4fe;border-left:5px solid #6f42c1;padding:15px;border-radius:8px;color:#1f2937;font-family:Arial,sans-serif;">
+        <h3 style="margin:0 0 10px;font-size:18px;color:#6f42c1;">🔞 PornMod</h3>
+        <p style="margin:0;">An adult video resource featuring categorized content, channel collections, 4K video listings, search and download functionality. 18+ only.</p>
+      </div>
+    `,
+  },
 
 ];
