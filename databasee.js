@@ -1743,7 +1743,7 @@ Netflix 2.0
 },
     // frameXTV
   {
-    siteName: "frameXTV",
+    siteName: "frameXTV <sub>Online Streaming</sub>",
     category: "Movie & Series",
 
     siteFeatures: [
@@ -1863,7 +1863,7 @@ Netflix 2.0
 
   // PornMod
   {
-    siteName: "PornMod",
+    siteName: "PornMod <sub>Only for Adults</sub>",
     category: "Other",
 
     siteFeatures: [
