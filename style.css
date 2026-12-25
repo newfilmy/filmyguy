@@ -278,7 +278,7 @@ footer p {
 }
 
 .card-main.open .card {
-    max-height: 1000px;
+    max-height: 2000px;
     border-radius: 10px;
     background: #0b2a2c;
     margin: 8px 5px;
