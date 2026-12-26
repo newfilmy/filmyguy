@@ -1611,7 +1611,7 @@ const movieDatabase = [
 
   // CloudMovieZ
   {
-    siteName: "CloudMovieZ",
+    siteName: "CloudMovieZ <sub>BEST For Quality Lovers</sub>",
     category: "Movie & Series",
 
     siteFeatures: [
