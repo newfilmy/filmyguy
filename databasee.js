@@ -1735,7 +1735,7 @@ const movieDatabase = [
   category: "Movie & Series",
   siteFeatures: ["Netflix 2.0", "Quality 1080p Max"],
   more: ["Netflix 2.0"],
-  url: "https://netout.pages.dev/home",
+  url: "https://netout-app.pages.dev",
   tags: ["movie", "series", "netflix 2.0"],
   html: `<div style="background:#eef6ff;border:1px solid #b6d4fe;border-left:5px solid #6f42c1;padding:15px;border-radius:8px;color:#1f2937;font-family:Arial,sans-serif;">
 Netflix 2.0
